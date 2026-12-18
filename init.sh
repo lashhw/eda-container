@@ -2,7 +2,7 @@
 set -x
 
 subscription-manager register
-subscription-manager release --set=8.9
+subscription-manager release --set=8.10
 dnf config-manager --disable ubi-8-appstream-rpms
 dnf config-manager --disable ubi-8-baseos-rpms
 dnf config-manager --disable ubi-8-codeready-builder-rpms

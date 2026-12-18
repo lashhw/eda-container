@@ -12,4 +12,4 @@ podman create \
     --mount type=bind,src=/tmp/.X11-unix,dst=/tmp/.X11-unix \
     --userns=keep-id \
     --user=0:0 \
-    registry.access.redhat.com/ubi8-init:8.9
+    registry.access.redhat.com/ubi8-init:8.10
